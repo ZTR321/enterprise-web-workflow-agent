@@ -1,0 +1,33 @@
+name: Demo Candidate
+phone: "13800000000"
+email: "candidate@example.com"
+github: "https://github.com/ZTR321"
+target_roles:
+  - AI Agent 应用开发实习生
+  - 大模型应用工程实习生
+  - LLM / Agent Workflow 实习生
+  - AI Agent 评测 / 质量效能实习生
+preferred_locations:
+  - 上海
+  - Shanghai
+core_skills:
+  - Python
+  - LangGraph
+  - LangChain
+  - Agent
+  - Tool Calling
+  - RAG
+  - Prompt Engineering
+  - Hugging Face
+  - PyTorch
+  - Gradio
+  - Qwen
+  - LoRA
+proof_points:
+  - Qwen2.5-7B LoRA 指令微调，覆盖数据构建、训练配置、效果验证和权重保存
+  - LangGraph 金融问答与合规审核 Workflow，包含 Researcher / Tool / Reviewer 链路
+  - 封装外部行情查询工具，加入参数校验、请求超时和异常兜底
+constraints:
+  - 一周内到岗
+  - 每周可实习 5 天
+  - 不自动提交真实投递申请

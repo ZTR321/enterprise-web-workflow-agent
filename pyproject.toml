@@ -1,0 +1,30 @@
+[project]
+name = "jobpilot-browser-agent"
+version = "0.1.0"
+description = "A safe browser agent for recruiting portal research and application preparation"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "browser-use[core]>=0.13.1",
+    "openai>=2.16.0",
+    "pillow>=12.2.0",
+    "playwright>=1.57.0",
+    "pydantic>=2.12.5",
+    "pytest>=9.0.3",
+    "python-dotenv>=1.2.2",
+    "pyyaml>=6.0.3",
+    "rich>=14.3.1",
+]
+
+[project.scripts]
+jobpilot = "jobpilot_browser_agent.cli:main"
+jobpilot-browser-agent = "jobpilot_browser_agent.cli:main"
+
+[tool.pytest.ini_options]
+addopts = "-q -s"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[build-system]
+requires = ["uv_build>=0.11.1,<0.12.0"]
+build-backend = "uv_build"

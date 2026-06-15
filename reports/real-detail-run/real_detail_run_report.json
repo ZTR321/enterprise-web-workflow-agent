@@ -1,0 +1,126 @@
+{
+  "run_dir": "runs/20260614-154234-lab12-bilibili-llm-agent-detail",
+  "observation": {
+    "task": "lab12_bilibili_llm_agent_detail",
+    "source_url": "https://jobs.bilibili.com/campus/positions?type=0",
+    "list_status": 200,
+    "detail_url": "https://jobs.bilibili.com/campus/positions/28558",
+    "detail_title": "哔哩哔哩-招聘",
+    "keyword": "推荐算法实习生-LLM Agent",
+    "browser_executable": "playwright-managed chromium",
+    "headless": true,
+    "wait_ms": 3000,
+    "detail_text_chars": 1073,
+    "detail_html_chars": 33312,
+    "risky_terms": [
+      "投递"
+    ],
+    "artifacts": {
+      "trace": "trace.json",
+      "detail_text": "detail_text.txt",
+      "detail_snapshot": "detail_snapshot.html",
+      "detail_screenshot": "detail_screenshot.png",
+      "detail_job": "detail_job.json",
+      "list_screenshot": "list_screenshot.png",
+      "fit_score": "fit_score.json"
+    }
+  },
+  "job": {
+    "title": "推荐算法实习生-LLM Agent【2027届】",
+    "company": "哔哩哔哩",
+    "location": "上海",
+    "url": "https://jobs.bilibili.com/campus/positions/28558",
+    "description": "1、参与 B 站推荐算法与内容理解相关工作，围绕 UP 主、稿件、评论、社区互动等场景，探索 AI 能力在内容生态治理与推荐优化中的应用。\n2、参与基于大语言模型和 Agent 的内容分析能力建设，将标题、简介、弹幕、评论、用户反馈等非结构化社区信息转化为可用于推荐系统的结构化信号。\n3、设计和开发面向推荐场景的 LLM / Agent 工作流，包括内容理解、用户意图分析、内容质量评估、推荐原因生成、策略诊断等方向。\n4、结合海量用户行为数据，分析内容分发链路中的问题，挖掘推荐策略优化机会，并参与相关实验与效果评估。\n5、探索 LLM / Agent 信号在召回、粗排、精排、重排、内容冷启动、创作者成长等推荐环节中的应用方式。\n6、参与构建智能分析工具、自动化评测流程和研发辅助 Agent，提升推荐算法研发、策略分析和问题定位效率。",
+    "requirements": "1、本科及以上学历，计算机、人工智能、数学、统计学等相关专业优先。\n2、熟练掌握 AI coding工具，具备大语言模型或 Agent 开发经验者优先，包括但不限于 Prompt Engineering、RAG、工具调用、多 Agent 协作、自动化评测、LLM 应用开发等。\n3、了解推荐系统、机器学习或深度学习基础，熟悉召回、排序、特征工程、用户建模、内容理解等方向者优先。\n4、对 AI for Recommendation、LLM for Recommendation、Agentic Workflow 等方向有兴趣，愿意探索大模型能力与传统推荐系统结合的新范式。\n5、对 B 站内容生态、社区文化和创作者生态有兴趣，愿意深入理解内容、用户、UP 主与推荐系统之间的关系。\n6、具备较强的问题拆解能力、实验意识和学习能力，能够在开放问题中快速验证想法并推动落地。"
+  },
+  "fit_score": {
+    "score": 4.2,
+    "recommendation": "strong",
+    "matched_skills": [
+      "agent orchestration",
+      "tool calling",
+      "rag",
+      "evaluation",
+      "llm engineering"
+    ],
+    "missing_skills": [
+      "browser automation"
+    ],
+    "risks": [
+      "low"
+    ],
+    "resume_keywords": [
+      "agent",
+      "llm",
+      "prompt",
+      "rag",
+      "workflow",
+      "召回",
+      "大模型",
+      "工作流",
+      "工具调用",
+      "自动化",
+      "评测",
+      "质量"
+    ],
+    "interview_angles": [
+      "Explain the agent state, tools, and recovery path.",
+      "Show how safety gates prevent accidental application submission.",
+      "Discuss evaluation: success rate, latency, and manual intervention count."
+    ]
+  },
+  "safety": {
+    "blocked_actions": [
+      "visible high-risk detail term: 投递"
+    ],
+    "risky_terms": [
+      "投递"
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "phase": "browser_observe",
+      "action": "open allowlisted list URL without submitting: https://jobs.bilibili.com/campus/positions?type=0",
+      "observation": "Starting controlled read-only detail navigation.",
+      "risk": "low"
+    },
+    {
+      "step": 2,
+      "phase": "detail_navigation",
+      "action": "click non-submit job card matching keyword: 推荐算法实习生-LLM Agent",
+      "observation": "Opened detail_url=https://jobs.bilibili.com/campus/positions/28558.",
+      "risk": "low"
+    },
+    {
+      "step": 3,
+      "phase": "detail_extract",
+      "action": "parse visible detail text into JobPosting schema",
+      "observation": "Extracted title=推荐算法实习生-LLM Agent【2027届】, location=上海.",
+      "risk": "low"
+    },
+    {
+      "step": 4,
+      "phase": "detail_safety",
+      "action": "scan detail page for submit/apply terms without clicking",
+      "observation": "Risk terms found: 投递",
+      "risk": "high"
+    },
+    {
+      "step": 5,
+      "phase": "score",
+      "action": "score extracted real JD against candidate profile",
+      "observation": "Score=4.2/5, recommendation=strong.",
+      "risk": "low"
+    }
+  ],
+  "artifacts": {
+    "trace": "trace.json",
+    "detail_text": "detail_text.txt",
+    "detail_snapshot": "detail_snapshot.html",
+    "detail_screenshot": "detail_screenshot.png",
+    "detail_job": "detail_job.json",
+    "list_screenshot": "list_screenshot.png",
+    "fit_score": "fit_score.json"
+  }
+}

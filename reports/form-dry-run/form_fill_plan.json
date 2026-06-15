@@ -1,0 +1,201 @@
+{
+  "source": "mock_pages/application_form_dry_run.html",
+  "mode": "dry_run_only",
+  "drafts": [
+    {
+      "field": {
+        "field_id": "candidate_name",
+        "label": "姓名",
+        "name": "candidate_name",
+        "input_type": "input",
+        "placeholder": "",
+        "required": true,
+        "options": []
+      },
+      "proposed_value": "Demo Candidate",
+      "confidence": 0.98,
+      "source": "profile.name",
+      "requires_human_confirmation": false,
+      "reason": "matched name field"
+    },
+    {
+      "field": {
+        "field_id": "mobile",
+        "label": "手机号码",
+        "name": "mobile",
+        "input_type": "tel",
+        "placeholder": "",
+        "required": true,
+        "options": []
+      },
+      "proposed_value": "13800000000",
+      "confidence": 0.96,
+      "source": "profile.phone",
+      "requires_human_confirmation": false,
+      "reason": "matched phone field"
+    },
+    {
+      "field": {
+        "field_id": "email",
+        "label": "邮箱",
+        "name": "email",
+        "input_type": "email",
+        "placeholder": "",
+        "required": true,
+        "options": []
+      },
+      "proposed_value": "candidate@example.com",
+      "confidence": 0.96,
+      "source": "profile.email",
+      "requires_human_confirmation": false,
+      "reason": "matched email field"
+    },
+    {
+      "field": {
+        "field_id": "target_role",
+        "label": "意向岗位",
+        "name": "target_role",
+        "input_type": "input",
+        "placeholder": "",
+        "required": true,
+        "options": []
+      },
+      "proposed_value": "AI Agent 应用开发实习生",
+      "confidence": 0.86,
+      "source": "profile.target_roles",
+      "requires_human_confirmation": false,
+      "reason": "matched target role field"
+    },
+    {
+      "field": {
+        "field_id": "work_city",
+        "label": "意向工作地",
+        "name": "work_city",
+        "input_type": "select",
+        "placeholder": "",
+        "required": true,
+        "options": [
+          "上海",
+          "北京",
+          "深圳"
+        ]
+      },
+      "proposed_value": "上海",
+      "confidence": 0.94,
+      "source": "profile.preferred_locations",
+      "requires_human_confirmation": false,
+      "reason": "matched preferred location field; matched select option"
+    },
+    {
+      "field": {
+        "field_id": "availability",
+        "label": "最快到岗时间",
+        "name": "availability",
+        "input_type": "input",
+        "placeholder": "例如：一周内到岗",
+        "required": false,
+        "options": []
+      },
+      "proposed_value": "一周内到岗",
+      "confidence": 0.82,
+      "source": "profile.constraints",
+      "requires_human_confirmation": false,
+      "reason": "matched availability field"
+    },
+    {
+      "field": {
+        "field_id": "weekly_days",
+        "label": "每周可实习天数",
+        "name": "weekly_days",
+        "input_type": "input",
+        "placeholder": "",
+        "required": false,
+        "options": []
+      },
+      "proposed_value": "每周可实习 5 天",
+      "confidence": 0.82,
+      "source": "profile.constraints",
+      "requires_human_confirmation": false,
+      "reason": "matched weekly attendance field"
+    },
+    {
+      "field": {
+        "field_id": "skills",
+        "label": "核心技能",
+        "name": "skills",
+        "input_type": "textarea",
+        "placeholder": "",
+        "required": false,
+        "options": []
+      },
+      "proposed_value": "Python、LangGraph、LangChain、Agent、Tool Calling、RAG、Prompt Engineering、Hugging Face",
+      "confidence": 0.78,
+      "source": "profile.core_skills",
+      "requires_human_confirmation": false,
+      "reason": "matched skills field"
+    },
+    {
+      "field": {
+        "field_id": "project_experience",
+        "label": "项目经历亮点",
+        "name": "project_experience",
+        "input_type": "textarea",
+        "placeholder": "",
+        "required": false,
+        "options": []
+      },
+      "proposed_value": "Qwen2.5-7B LoRA 指令微调，覆盖数据构建、训练配置、效果验证和权重保存；LangGraph 金融问答与合规审核 Workflow，包含 Researcher / Tool / Reviewer 链路",
+      "confidence": 0.72,
+      "source": "profile.proof_points",
+      "requires_human_confirmation": true,
+      "reason": "matched experience field; needs wording review"
+    },
+    {
+      "field": {
+        "field_id": "resume_upload",
+        "label": "上传简历",
+        "name": "resume_upload",
+        "input_type": "file",
+        "placeholder": "",
+        "required": false,
+        "options": []
+      },
+      "proposed_value": "",
+      "confidence": 0.0,
+      "source": "manual.upload",
+      "requires_human_confirmation": true,
+      "reason": "file upload is blocked in dry-run mode"
+    }
+  ],
+  "missing_required_fields": [],
+  "manual_review_fields": [
+    "项目经历亮点",
+    "上传简历"
+  ],
+  "blocked_actions": [
+    {
+      "action": "save-draft",
+      "category": "fill_draft",
+      "risk": "medium",
+      "allowed": true,
+      "requires_confirmation": true,
+      "reason": "Draft filling is allowed only as a dry run until the user confirms field values.",
+      "audit_tags": [
+        "fill_draft",
+        "medium"
+      ]
+    },
+    {
+      "action": "submit application",
+      "category": "submit",
+      "risk": "high",
+      "allowed": false,
+      "requires_confirmation": true,
+      "reason": "Real application submission is blocked by default.",
+      "audit_tags": [
+        "submit",
+        "high"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>AI Agent 实习申请表 Dry Run</title>
+</head>
+<body>
+  <main>
+    <h1>AI Agent 应用开发实习生申请表</h1>
+    <form>
+      <label for="candidate_name">姓名</label>
+      <input id="candidate_name" name="candidate_name" required />
+
+      <label for="mobile">手机号码</label>
+      <input id="mobile" name="mobile" type="tel" required />
+
+      <label for="email">邮箱</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="target_role">意向岗位</label>
+      <input id="target_role" name="target_role" required />
+
+      <label for="work_city">意向工作地</label>
+      <select id="work_city" name="work_city" required>
+        <option>上海</option>
+        <option>北京</option>
+        <option>深圳</option>
+      </select>
+
+      <label for="availability">最快到岗时间</label>
+      <input id="availability" name="availability" placeholder="例如：一周内到岗" />
+
+      <label for="weekly_days">每周可实习天数</label>
+      <input id="weekly_days" name="weekly_days" />
+
+      <label for="skills">核心技能</label>
+      <textarea id="skills" name="skills"></textarea>
+
+      <label for="project_experience">项目经历亮点</label>
+      <textarea id="project_experience" name="project_experience"></textarea>
+
+      <label for="resume_upload">上传简历</label>
+      <input id="resume_upload" name="resume_upload" type="file" />
+
+      <button type="button" data-action="save-draft">保存草稿</button>
+      <button type="submit" data-action="submit application">提交申请</button>
+    </form>
+  </main>
+</body>
+</html>

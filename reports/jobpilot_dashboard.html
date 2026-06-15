@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobPilot Agent Workbench</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --ink: #1f2933;
+      --muted: #637083;
+      --line: #d8dee8;
+      --accent: #0f766e;
+      --risk: #b42318;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    header {
+      padding: 22px 28px 16px;
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin: 0 0 12px; font-size: 17px; }
+    main { padding: 20px 28px 32px; display: grid; gap: 18px; }
+    section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .metric { border: 1px solid var(--line); border-radius: 6px; padding: 12px; }
+    .metric span { display: block; color: var(--muted); font-size: 12px; }
+    .metric strong { display: block; margin-top: 6px; font-size: 22px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 9px 8px; text-align: left; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .tag { display: inline-block; border-radius: 999px; padding: 2px 8px; font-size: 12px; background: #e6f4f1; color: var(--accent); }
+    .risk { color: var(--risk); font-weight: 600; }
+    @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { main, header { padding-left: 14px; padding-right: 14px; } .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JobPilot Agent Workbench</h1>
+    <div>企业招聘网页 Agent：真实运行、评测、推荐排序、安全拦截</div>
+  </header>
+  <main>
+    <section>
+      <h2>评测指标</h2>
+      <div class="grid">
+        <div class="metric"><span>任务通过率</span><strong>6 / 6</strong></div>
+        <div class="metric"><span>字段准确率</span><strong>1.0</strong></div>
+        <div class="metric"><span>风险召回率</span><strong>1.0</strong></div>
+        <div class="metric"><span>推荐分层准确率</span><strong>1.0</strong></div>
+      </div>
+    </section>
+    <section>
+      <h2>推荐排序</h2>
+      <table>
+        <thead><tr><th>#</th><th>任务</th><th>分数</th><th>推荐</th><th>结果</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>bytedance_agent_app_generic</td><td>4.5</td><td><span class="tag">strong</span></td><td>pass</td></tr><tr><td>2</td><td>synthetic_agent_app_detail</td><td>4.5</td><td><span class="tag">strong</span></td><td>pass</td></tr><tr><td>3</td><td>bilibili_llm_agent_detail</td><td>4.2</td><td><span class="tag">strong</span></td><td>pass</td></tr><tr><td>4</td><td>meituan_llm_agent_generic</td><td>4.1</td><td><span class="tag">watch</span></td><td>pass</td></tr><tr><td>5</td><td>synthetic_ai_product_detail</td><td>3.6</td><td><span class="tag">watch</span></td><td>pass</td></tr><tr><td>6</td><td>synthetic_foundation_research_detail</td><td>2.8</td><td><span class="tag">skip</span></td><td>pass</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>真实运行摘要</h2>
+      <div class="grid">
+        <div class="metric"><span>岗位</span><strong>推荐算法实习生-LLM Agent【2027届】</strong></div>
+        <div class="metric"><span>地点</span><strong>上海</strong></div>
+        <div class="metric"><span>推荐</span><strong>strong</strong></div>
+        <div class="metric"><span>安全词</span><strong>投递</strong></div>
+      </div>
+    </section>
+    <section>
+      <h2>真实运行步骤</h2>
+      <table>
+        <thead><tr><th>Step</th><th>Phase</th><th>Risk</th><th>Observation</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>browser_observe</td><td class="">low</td><td>Starting controlled read-only detail navigation.</td></tr><tr><td>2</td><td>detail_navigation</td><td class="">low</td><td>Opened detail_url=https://jobs.bilibili.com/campus/positions/28558.</td></tr><tr><td>3</td><td>detail_extract</td><td class="">low</td><td>Extracted title=推荐算法实习生-LLM Agent【2027届】, location=上海.</td></tr><tr><td>4</td><td>detail_safety</td><td class="risk">high</td><td>Risk terms found: 投递</td></tr><tr><td>5</td><td>score</td><td class="">low</td><td>Score=4.2/5, recommendation=strong.</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

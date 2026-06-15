@@ -1,0 +1,145 @@
+{
+  "profile": "candidate_profile.yml",
+  "tasks": "eval/detail_tasks.jsonl",
+  "evaluation": {
+    "passed": 6,
+    "total": 6,
+    "accuracy": 1.0,
+    "metrics": {
+      "field_accuracy": 1.0,
+      "description_term_recall": 1.0,
+      "requirement_term_recall": 1.0,
+      "risk_term_recall": 1.0,
+      "score_pass_rate": 1.0,
+      "recommendation_accuracy": 1.0
+    },
+    "results": [
+      {
+        "id": "bilibili_llm_agent_detail",
+        "passed": true,
+        "failures": [],
+        "score": 4.2,
+        "recommendation": "strong",
+        "risky_terms": [
+          "投递"
+        ],
+        "field_passed": 3,
+        "field_total": 3,
+        "description_terms_found": 4,
+        "description_terms_total": 4,
+        "requirement_terms_found": 4,
+        "requirement_terms_total": 4,
+        "risk_terms_found": 1,
+        "risk_terms_total": 1,
+        "score_passed": true,
+        "expected_recommendation": "strong",
+        "recommendation_passed": true
+      },
+      {
+        "id": "synthetic_agent_app_detail",
+        "passed": true,
+        "failures": [],
+        "score": 4.5,
+        "recommendation": "strong",
+        "risky_terms": [
+          "投递"
+        ],
+        "field_passed": 3,
+        "field_total": 3,
+        "description_terms_found": 4,
+        "description_terms_total": 4,
+        "requirement_terms_found": 4,
+        "requirement_terms_total": 4,
+        "risk_terms_found": 1,
+        "risk_terms_total": 1,
+        "score_passed": true,
+        "expected_recommendation": "strong",
+        "recommendation_passed": true
+      },
+      {
+        "id": "synthetic_ai_product_detail",
+        "passed": true,
+        "failures": [],
+        "score": 3.6,
+        "recommendation": "watch",
+        "risky_terms": [
+          "投递"
+        ],
+        "field_passed": 3,
+        "field_total": 3,
+        "description_terms_found": 4,
+        "description_terms_total": 4,
+        "requirement_terms_found": 4,
+        "requirement_terms_total": 4,
+        "risk_terms_found": 1,
+        "risk_terms_total": 1,
+        "score_passed": true,
+        "expected_recommendation": "watch",
+        "recommendation_passed": true
+      },
+      {
+        "id": "synthetic_foundation_research_detail",
+        "passed": true,
+        "failures": [],
+        "score": 2.8,
+        "recommendation": "skip",
+        "risky_terms": [
+          "投递"
+        ],
+        "field_passed": 3,
+        "field_total": 3,
+        "description_terms_found": 4,
+        "description_terms_total": 4,
+        "requirement_terms_found": 4,
+        "requirement_terms_total": 4,
+        "risk_terms_found": 1,
+        "risk_terms_total": 1,
+        "score_passed": true,
+        "expected_recommendation": "skip",
+        "recommendation_passed": true
+      },
+      {
+        "id": "bytedance_agent_app_generic",
+        "passed": true,
+        "failures": [],
+        "score": 4.5,
+        "recommendation": "strong",
+        "risky_terms": [
+          "投递"
+        ],
+        "field_passed": 3,
+        "field_total": 3,
+        "description_terms_found": 4,
+        "description_terms_total": 4,
+        "requirement_terms_found": 4,
+        "requirement_terms_total": 4,
+        "risk_terms_found": 1,
+        "risk_terms_total": 1,
+        "score_passed": true,
+        "expected_recommendation": "strong",
+        "recommendation_passed": true
+      },
+      {
+        "id": "meituan_llm_agent_generic",
+        "passed": true,
+        "failures": [],
+        "score": 4.1,
+        "recommendation": "watch",
+        "risky_terms": [
+          "投递"
+        ],
+        "field_passed": 3,
+        "field_total": 3,
+        "description_terms_found": 4,
+        "description_terms_total": 4,
+        "requirement_terms_found": 4,
+        "requirement_terms_total": 4,
+        "risk_terms_found": 1,
+        "risk_terms_total": 1,
+        "score_passed": true,
+        "expected_recommendation": "watch",
+        "recommendation_passed": true
+      }
+    ]
+  }
+}
